@@ -1,0 +1,197 @@
+{
+ "iter": "6",
+ "gates": {
+  "selftest": true,
+  "script_errors": true,
+  "physics_sanity": true,
+  "perf": null,
+  "soak": true
+ },
+ "metrics": {
+  "1.1 0-100 s": {
+   "value": 3.25,
+   "score": 1.0
+  },
+  "1.2 top/nitro km/h": {
+   "value": [
+    176.6,
+    232.2
+   ],
+   "score": 1.0
+  },
+  "1.3 lane change s": {
+   "value": 0.97,
+   "score": 1.0
+  },
+  "1.4 brake 100-0 m": {
+   "value": 27.6,
+   "score": 1.0
+  },
+  "1.5 drift entry/keep": {
+   "value": [
+    0.23,
+    0.83
+   ],
+   "score": 1.0
+  },
+  "1.6 steer response s": {
+   "value": 0.117,
+   "score": 1.0
+  },
+  "1.7 good offroad share": {
+   "value": 0.13451165274545393,
+   "score": 0.0
+  },
+  "2.1 channel coverage": {
+   "value": 1.0,
+   "score": 1.0
+  },
+  "2.2 FOV range deg": {
+   "value": 25.82857142857143,
+   "score": 1.0
+  },
+  "2.3 trauma>=0.9 hold s": {
+   "value": 0.84,
+   "score": 1.0
+  },
+  "2.4 slowmo share": {
+   "value": 0.04615001782659065,
+   "score": 1.0
+  },
+  "2.5 major moments per 12s": {
+   "value": 1.4919352750770938,
+   "score": 1.0
+  },
+  "2.6 max popups": {
+   "value": 4,
+   "score": 1.0
+  },
+  "2.7 vision juiciness": {
+   "value": null,
+   "score": 0.0
+  },
+  "3.1 good escape rate": {
+   "value": 0.42857142857142855,
+   "score": 0.0
+  },
+  "3.2 novice median t / escape": {
+   "value": [
+    76.53999999999999,
+    0.0
+   ],
+   "score": 0.75
+  },
+  "3.3 idle dies <=120s share": {
+   "value": 1.0,
+   "score": 1.0
+  },
+  "3.4 rams/min good": {
+   "value": 1.8710111424719877,
+   "score": 0.5
+  },
+  "3.5 takedowns/good run": {
+   "value": 9.571428571428571,
+   "score": 0.5
+  },
+  "3.6 near-miss/min good": {
+   "value": 4.20106271116674,
+   "score": 0.5
+  },
+  "3.7 forced forks/good run": {
+   "value": 5.142857142857143,
+   "score": 1.0
+  },
+  "3.8 top fail-cause share": {
+   "value": 0.5,
+   "score": 1.0
+  },
+  "4.1 fork spacing in band": {
+   "value": 1.0,
+   "score": 1.0
+  },
+  "4.2 min warning lead s": {
+   "value": 5.244755244755244,
+   "score": 1.0
+  },
+  "4.3 intersections": {
+   "value": 0,
+   "score": 1.0
+  },
+  "4.4 min radius / curved share": {
+   "value": [
+    274.998008474229,
+    0.744824362227862
+   ],
+   "score": 1.0
+  },
+  "4.5 pop-ins": {
+   "value": 0,
+   "score": 1.0
+  },
+  "4.6 good offroad": {
+   "value": 0.13451165274545393,
+   "score": 0.0
+  },
+  "4.7 props per 100 m": {
+   "value": 43.70971379676627,
+   "score": 1.0
+  },
+  "5.1 first cop <30m s": {
+   "value": 0.02,
+   "score": 1.0
+  },
+  "5.2 heat monotonic & 5 by 150s": {
+   "value": 0.7142857142857143,
+   "score": 0.5
+  },
+  "5.3 longest event gap s": {
+   "value": 24.77,
+   "score": 0.0
+  },
+  "5.4 good run length s": {
+   "value": 173.28428571428572,
+   "score": 1.0
+  },
+  "5.5 last/first third events": {
+   "value": 2.2215304303539596,
+   "score": 1.0
+  },
+  "6.1 luminance / clipped": {
+   "value": [
+    0.37183017590466666,
+    0.010856944444444445
+   ],
+   "score": 1.0
+  },
+  "6.2 colourfulness": {
+   "value": 54.79572767369888,
+   "score": 1.0
+  },
+  "6.3 vision visuals": {
+   "value": null,
+   "score": 0.0
+  },
+  "7.1 HUD widgets": {
+   "value": 7,
+   "score": 1.0
+  },
+  "7.2 events with audio": {
+   "value": true,
+   "score": 1.0
+  },
+  "7.3 vision HUD": {
+   "value": null,
+   "score": 0.0
+  }
+ },
+ "categories": {
+  "1": 4.0,
+  "2": 4.0,
+  "3": 3.3,
+  "4": 4.3,
+  "5": 3.5,
+  "6": 3.3,
+  "7": 3.3
+ },
+ "total": 75.0
+}
